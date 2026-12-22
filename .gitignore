@@ -206,3 +206,9 @@ GitHub.sublime-settings
 
 # Local History for Visual Studio Code
 .history
+
+# Installed by consumers, never from a lock file of its own; CI writes the workspace file
+pnpm-workspace.yaml
+pnpm-lock.yaml
+package-lock.json
+yarn.lock

@@ -1,6 +1,6 @@
 import EventEmitter from '@dom111/typed-event-emitter/EventEmitter';
 /** Package name → exact version, as loaded. */
-export declare type PluginManifest = {
+export type PluginManifest = {
   [name: string]: string;
 };
 export interface IEngine {
